@@ -100,4 +100,4 @@ Setting 1 has only `EPI-oracle`. In EPI the baseline-hazard shift nu is estimate
 
 Variances are on the original scale, not multiplied by 10 as in the manuscript tables, and the relative efficiency (RE) is not stored: RE = MSE of `Internal-only Bayesian` / MSE of the method.
 
-**Prediction table** (`pred`): columns `model`, `RMSPE_0.3`, `RMSPE_0.5`, `RMSPE_0.7` (root mean squared error between the predicted and the true survival probability at t = 0.3, 0.5, 0.7), `IBS` (integrated Brier score over (0, 1]) and `C-index` (Harrell's concordance of the linear predictor). They are evaluated on the validation data with the true event times (no IPCW weighting). Definitions: `common/Summary_Functions.R`, section D.
+**Prediction table** (`pred`): columns `model`, `RMSPE_0.3`, `RMSPE_0.5`, `RMSPE_0.7` (root mean squared error between the predicted and the true survival probability at t = 0.3, 0.5, 0.7), `IBS` (integrated Brier score over (0, 1]) and `C-index` (Harrell's concordance of the linear predictor). They are evaluated on the validation data with the true event times (no IPCW weighting). Definitions: `EPIcox/R/Summary_Functions.R`, section D.
