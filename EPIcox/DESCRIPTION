@@ -1,0 +1,18 @@
+Package: EPIcox
+Type: Package
+Title: External-Prediction-Informed Bayesian Cox Model for Censored Outcomes
+Version: 0.1.0
+Authors@R: person("Anonymous", role = c("aut", "cre"), email = "anonymous@example.com")
+Description: MCMC chain (Rcpp) of the EPI method, a Bayesian discrete-hazard Cox model whose
+    prior is built from external risk predictions at given time points through a
+    Kullback-Leibler divergence, with the working models of the missing covariates, an optional
+    Bayesian adaptive LASSO, and an optional baseline-hazard shift of the external population.
+    The package also contains the functions that summarize the simulation study: bias, mean
+    squared error, variances and coverage over replications, the variance adjustment of the
+    outcome-model coefficients, and the prediction performance on validation data.
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: Rcpp, survival, Matrix, stats, utils
+LinkingTo: Rcpp
+SystemRequirements: C++ compiler, GNU make (macOS: Accelerate framework)

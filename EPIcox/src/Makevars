@@ -1,0 +1,7 @@
+# -O3 as in the runs of the study
+PKG_CXXFLAGS = -O3
+# macOS: the chain uses the vectorized exp of the Accelerate framework
+UNAME := $(shell uname -s)
+ifeq ($(UNAME),Darwin)
+PKG_LIBS = -framework Accelerate
+endif

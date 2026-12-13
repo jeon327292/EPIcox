@@ -1,0 +1,7 @@
+useDynLib(EPIcox, .registration = TRUE)
+exportPattern("^[^\\.]")
+importFrom(Rcpp, sourceCpp)
+import(survival)
+importFrom(Matrix, bdiag)
+importFrom(stats, aggregate, coef, cor, glm, lm, sd, setNames, var, vcov, binomial, plogis, pnorm, qnorm, rnorm)
+importFrom(utils, head)
